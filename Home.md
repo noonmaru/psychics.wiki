@@ -44,3 +44,4 @@
     * [[Unit test]]
     * [[Docker]]
     * [[Remote agentlib]]
+  * [[Update]]
