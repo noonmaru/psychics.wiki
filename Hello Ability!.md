@@ -2,14 +2,18 @@
 
 직접 프로젝트를 구성한다면 비슷한 의존성을 가진 여러 프로젝트를 한번에 빌드하고 간편한 의존성 버전 관리를 위해 Gradle Multiproject를 사용하는것을 추천합니다.
 
-# 프로젝트 만들기
-1. Project 탭에서 abilities 모듈을 여세요.
+---
+1. abilities로 이동하기
+
+Project 탭에서 abilities 모듈을 여세요.
 
 [[images/Tutorial_1.png]]
 
 ---
 
-2. sample 모듈을 원하는 이름으로 복제하세요. F5를 누르면 간단하게 복제할 수 있습니다.
+2. sample 모듈 복제하기
+
+sample 모듈을 원하는 이름으로 복제하세요. F5를 누르면 간단하게 복제할 수 있습니다.
 
 [[images/Tutorial_2.png]]
 
@@ -19,7 +23,9 @@ sample은 제가 미리 만들어둔 예제 능력입니다.
 
 ---
 
-3. 복제 후 Ctrl + Shift + O를 누르거나 오른쪽에 있는 Gradle 탭을 눌러 새로고침(Reload All Gradle Projects)을 눌러주세요.
+3. 모듈 인식시키기
+
+복제 후 Ctrl + Shift + O를 누르거나 오른쪽에 있는 Gradle 탭을 눌러 새로고침(Reload All Gradle Projects)을 눌러주세요.
 
 [[images/Tutorial_3.png]]
 
@@ -31,13 +37,17 @@ sample은 제가 미리 만들어둔 예제 능력입니다.
 
 ---
 
-4. myability/src/main/kotlin 하위에 있는 패키지와 파일을 모두 삭제합시다.
+4. 기존 코드 삭제하기
+
+myability/src/main/kotlin 하위에 있는 패키지와 파일을 모두 삭제합시다.
 
 [[images/Tutorial_5.png]]
 
 ---
 
-5. 원하는 패키지와 코틀린 파일을 만들어봅시다.
+5. 패키지와 파일 만들기
+
+원하는 이름의 패키지와 코틀린 파일을 만들어봅시다.
 
 [[images/Tutorial_6.png]]
 
@@ -45,7 +55,9 @@ sample은 제가 미리 만들어둔 예제 능력입니다.
 
 ---
 
-6. MyAbility 파일을 열어서 클래스를 만들고 `com.github.noonmaru.psychics.Ability`를 상속하세요
+6. Ability 클래스 만들기
+
+MyAbility 파일을 열어서 클래스를 만들고 `com.github.noonmaru.psychics.Ability`를 상속하세요
 
 [[images/Tutorial_7.png]]
 
@@ -78,7 +90,7 @@ sample은 제가 미리 만들어둔 예제 능력입니다.
 서버에 적용하기위한 jar파일을 만드는 방법입니다.
 
     1. Gradle 탭에서 Tasks/build/build 태스크를 클릭하여 빌드실행
-    2. 터미널에서 `./gradlew build` 를 실행
+    2. 또는 터미널에서 `./gradlew build` 를 실행
 
 [[images/Tutorial_10.png]]
 

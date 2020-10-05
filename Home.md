@@ -21,7 +21,7 @@
   * [[개발환경]]
   * [[Ability]]
     * [[Hello Ability!]]
-    * [[Init]]
+    * [[Lifecycle functions]]
     * [[Event]]
     * [[Task]]
     * [[Test]]
