@@ -39,27 +39,27 @@ class MyAbility : Ability<AbilityConcept>() {
 빌드하여 서버에 적용 후 myfirstpsychic.yml 파일의 abilities.myfirstability.common에 `level-requirement: 10`를 추가해보세요
 
 > myfirstpsychic.yml
-```yaml
-display-name: myfirstpsychic
-health-bonus: 0.0
-health-regen-per-tick: 0.0
-mana: 0.0
-mana-regen-per-tick: 0.0
-mana-color: BLUE
-description: [
+> ```yaml
+> display-name: myfirstpsychic
+> health-bonus: 0.0
+> health-regen-per-tick: 0.0
+> mana: 0.0
+> mana-regen-per-tick: 0.0
+> mana-color: BLUE
+> description: []
+>
+> abilities:
+>   myfirstability:
+>     ability: .myability
+>     common:
+>       display-name: myability
+>       type: PASSIVE
+>       level-requirement: 10
+>       interruptible: false
+>       supply-items: []
+>       description: []
+>```
 
-abilities:
-  myfirstability:
-    ability: .myability
-    common:
-      display-name: myability
-      type: PASSIVE
-      level-requirement: 10
-      interruptible: false
-      supply-items: []
-      description: []
-
-```
 레벨 0일때
 
 [[images/Test_1.png]]
@@ -72,7 +72,7 @@ abilities:
 
 > ### TIP
 > `override` 로 재정의되지 않은 `test` 함수는 다음 조건을 테스트합니다.
-> * 필요 레벨
 > * 활성 상태 (isEnabled)
+> * 필요 레벨
 > * 재사용 대기시간
 > * 마나
