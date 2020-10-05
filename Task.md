@@ -45,7 +45,7 @@ psychic은 [[Event]]에서 제작한 파일로 사용하겠습니다.
 ```kotlin
 class MyAbility : Ability<AbilityConcept>() {
     override fun onEnable() {
-        val task = psychic.runTaskLater(MyAbilityTask(), 100L) // 5초 뒤 호출
+        val task = psychic.runTaskLater(MyAbilityTask(), 100L)
         task.cancel()
     }
 }
