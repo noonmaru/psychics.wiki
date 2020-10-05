@@ -1,7 +1,9 @@
 ## 개요
-지정된 아이템으로 시전가능한 능력을 만들어봅시다.
-
 보는 방향으로 투사체를 발사하거나 사용자가 임의로 사용하는 능력에 적합합니다.
+
+지정된 아이템은 `AbilityConcept.wand` 로 설정할 수 있습니다.
+
+> 참조: [[Default properties]]
 
 ## 예제
 Ability 클래스에 `com.github.noonmaru.psychics.Ability`가 아닌 `com.github.noonmaru.psychics.ActiveAbility`를 상속하세요.
