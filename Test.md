@@ -66,6 +66,13 @@ abilities:
 
 ---
 
-레벨 1일때
+레벨 10일때
 
 [[images/Test_2.png]]
+
+> ### TIP
+> `override` 로 재정의되지 않은 `test` 함수는 다음 조건을 테스트합니다.
+> * 필요 레벨
+> * 활성 상태 (isEnabled)
+> * 재사용 대기시간
+> * 마나
