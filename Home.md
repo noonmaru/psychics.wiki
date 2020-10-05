@@ -35,7 +35,6 @@
     * [[Default properties]]
     * [[Custom properties]]
     * [[Properties template]]
-    * [[Custom template]]
     * [[Tooltip]]
   * [[Conventions]]
   * [[Debugging]]
