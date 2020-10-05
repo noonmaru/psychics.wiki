@@ -3,7 +3,7 @@
 
 > 참조: [[능력치와 스탯계수]]
 
-## Attribute (능력치)
+## EsperAttribute (능력치)
 ```kotlin
 class MyAbility : Ability<AbilityConcept>() {
     fun foo() {
