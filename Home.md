@@ -29,6 +29,7 @@
     * [[Attribute]]
     * [[Damage]]
     * [[Projectile]]
+    * [[Fake entity]]
     * [[TargetFilter]]
     * [[Save & Load]]
   * [[AbilityConcept]]
