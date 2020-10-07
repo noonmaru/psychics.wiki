@@ -50,4 +50,4 @@ Ability의 제너릭 타입이 MyAbilityConcept로 변경하여 MyAbilityConcept
 
 이렇게 제네릭 타입으로 레퍼런스를 정하는것은 객체지향 규약 위반이지만 AbilityConcept를 등록하는 보일러플레이트 코드를 제거하기 위해 이렇게 구현하였습니다.
 
-기본 속성들은 yml파일에서는 common 섹션 하위에 위치하게됩니다.
+기본 속성들은 yml파일의 common 섹션 하위에 위치하게됩니다.
