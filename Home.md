@@ -37,8 +37,3 @@
     * [[Properties template]]
     * [[Tooltip]]
   * [[Conventions]]
-  * [[Debugging]]
-    * [[Unit test]]
-    * [[Docker]]
-    * [[Remote agentlib]]
-  * [[Update]]
