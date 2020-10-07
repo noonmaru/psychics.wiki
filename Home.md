@@ -30,7 +30,7 @@
     * [[Damage]]
     * [[Projectile]]
     * [[Fake entity]]
-    * [[Save & Load]]
+    * [[Save and Load]]
   * [[AbilityConcept]]
     * [[Default properties]]
     * [[Custom properties]]
