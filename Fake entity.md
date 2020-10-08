@@ -11,7 +11,14 @@ class MyAbility : Ability<AbilityConcept>() {
 
     override fun onEnable() {
         // FakeEntity 생성
-        fakeEntity = psychic.spawnFakeEntity(getFakeEntityLocation(), ArmorStand::class.java)
+        fakeEntity = psychic.spawnFakeEntity(getFakeEntityLocation(), ArmorStand::class.java).apply {
+            updateMetadata<ArmorStand> { // ArmorStand로 캐스팅하여 속성 업데이트
+                isVisible = false
+            }
+            updateEquipment { // 장비 업데이트
+                helmet = ItemStack(Material.STONE)
+            }
+        }
         
         psychic.runTaskTimer({
             // 1 tick 마다 16칸 눈앞으로 이동
