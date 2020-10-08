@@ -15,7 +15,7 @@ import com.github.noonmaru.psychics.AbilityConcept
 import com.github.noonmaru.psychics.ActiveAbility
 
 class MyAbility : ActiveAbility<AbilityConcept>() {
-    override fun onCast(target: Any?) {
+    override fun onCast(event: PlayerEvent, action: WandAction, target: Any?) {
         // 능력 발동 코드
     }
 }
@@ -77,7 +77,7 @@ class MyAbility : ActiveAbility<AbilityConcept>() {
         }
     }
 
-    override fun onCast(target: Any?) {
+    override fun onCast(event: PlayerEvent, action: WandAction, target: Any?) {
          // target = targeter통해 얻어온 Location
     }
 }
