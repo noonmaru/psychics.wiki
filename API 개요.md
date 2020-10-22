@@ -4,7 +4,7 @@ Psychics의 API는 크게 3가지로 구성되어있습니다.
 * Psychic
 * Ability
 
-# Epser
+# Esper
 
 Psychic과 Ability에서 사용하는 org.bukkit.entity.Player 대응 객체입니다.
 
